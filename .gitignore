@@ -1,0 +1,13 @@
+﻿.venv/
+.env
+node_modules/
+dist/
+*.sqlite3
+__pycache__/
+media/
+*.pyc
+demo.local.txt
+admin.local.txt
+
+verify-neelpatil.local.txt
+.preview/
